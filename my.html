@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Website</title>
+  <style>
+    :root{--accent:#4f46e5;--bg:#0f172a;--card:#0b1220;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#071032, #071028);color:#e6eef8;line-height:1.5}
+    .container{max-width:1000px;margin:48px auto;padding:0 20px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .card{background:rgba(255,255,255,0.03);padding:22px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    h1{margin:0 0 10px 0;font-size:28px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;text-decoration:none}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+    .proj{padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01))}
+    footer{margin-top:36px;color:var(--muted);text-align:center;padding:24px 0}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.projects{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NP</div>
+        <div>
+          <div style="font-weight:700">Naitik Pansuriya</div>
+          <div style="font-size:12px;color:var(--muted)">Web Developer / IT Project</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#explore">explore</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Hello — I'm Naitik Pansuriya</h1>
+        <p class="lead">I build clean, responsive websites and small web apps. 
+                         This starter template is ready to customize for any IT project 
+                         or portfolio.</p>
+        <a class="cta" href="#contact">Get in touch</a
+        <h3 style="margin-top:18px">Skills</h3>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Node.js</span>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Contact</h3>
+        <p style="color:var(--muted);font-size:14px;margin:0 0 12px">Email: <strong>aarushnaitik26@gmail.com</strong></p>
+        <p style="color:var(--muted);font-size:14px;margin:0">Phone: <strong>+91 95746 48000</strong></p>
+
+        <h4 style="margin-top:16px">Mini bio</h4>
+        <p style="color:var(--muted);font-size:13px">Passionate about turning ideas into code. 
+                                                     Open to freelance and college projects.</p>
+      </aside>
+    </section>
+
+    <section id="about" style="margin-top:26px">
+      <div class="card">
+        <h2 style="margin-top:0">About this project</h2>
+        <p style="color:var(--muted)">This is a single-page starter website. You can expand 
+                                     it into a multi-page site or convert it into a React app. 
+                                     The contact form is static — if you want form submissions, 
+                                     I can help wire it to email or a backend.</p>
+      </div>
+    </section>
+
+    <section id="projects" style="margin-top:18px">
+      <h2 style="margin-bottom:10px">Projects</h2>
+      <div class="projects">
+        <div class="proj card">
+          <h3 style="margin:0 0 8px">Project A</h3>
+          <p style="color:var(--muted);margin:0">Short description of a web app, internship or college project.</p>
+        </div>
+        <div class="proj card">
+          <h3 style="margin:0 0 8px">Project B</h3>
+          <p style="color:var(--muted);margin:0">Short description of a website or tool.</p>
+        </div>
+        <div class="proj card">
+          <h3 style="margin:0 0 8px">Project C</h3>
+          <p style="color:var(--muted);margin:0">Another sample project.</p>
+        </div>
+        <div class="proj card">
+          <h3 style="margin:0 0 8px">Project D</h3>
+          <p style="color:var(--muted);margin:0">Yet another project placeholder.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <div class="card">
+        <h2 style="margin-top:0">Contact me</h2>
+        <!-- Static form: replace action with your backend endpoint when ready -->
+        <form onsubmit="event.preventDefault(); alert('This is a demo form. I can connect it to email or a backend for you.');">
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <input type="text" name="name" placeholder="Your name" style="flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" required>
+            <input type="email" name="email" placeholder="Email" style="flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" required>
+          </div>
+          <textarea name="message" placeholder="Message" rows="4" style="width:100%;margin-top:12px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" required></textarea>
+          <button style="margin-top:10px;padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:white">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      Made with care — customize it and tell me how I can help further.
+    </footer>
+  </div>
+
+  <script>
+    // Small enhancement: smooth scroll for nav links
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').substring(1);
+        document.getElementById(id).scrollIntoView({behavior:'smooth'});
+      })
+    })
+  </script>
+<img src="naitik.jpg" alt="Naitik Pansuriya" style="width:30%;border-radius:14px">
+</body>
+</html>
+  
+    <img src="naitik.png" alt="Naitik Pansuriya" class="profile-pic">
+    <h3 style="margin-top:16px">Naitik Pansuriya</h3>
+   
